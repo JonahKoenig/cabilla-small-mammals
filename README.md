@@ -6,7 +6,8 @@ Data and R code for:
 
 The study compares vegetation structure and small-mammal communities (camera trapping, 15-minute detection bins) in one ancient and one long-established secondary woodland at Cabilla Woods, Cornwall, managed by the Thousand Year Trust. There are 10 transects per woodland type (n = 20 transects); all analyses are at the transect level. Fieldwork took place in summer 2026.
 
-**Archive:** [Zenodo DOI to be added after the first release]
+**Archive:** [https://doi.org/10.5281/zenodo.24985313]
+             (https://doi.org/10.5281/zenodo.24985313)
 
 ## Reproducing the analysis
 
