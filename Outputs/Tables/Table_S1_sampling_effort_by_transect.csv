@@ -1,0 +1,21 @@
+"woodland","siteID","Transect","n_cameras","n_dates","n_camera_bins","camera_day_equivalents","first_date","last_date","bins_outside_fieldwork"
+"Ancient","A1","T1",4,8,2592,27,"04 Jun 2026","11 Jun 2026",0
+"Ancient","A2","T2",5,8,3627,37.78,"15 Jun 2026","22 Jun 2026",0
+"Ancient","A3","T3",4,4,1536,16,"22 Jun 2026","25 Jun 2026",0
+"Ancient","A4","T4",5,5,2391,24.91,"25 Jun 2026","29 Jun 2026",0
+"Ancient","A5","T5",4,6,1920,20,"28 Jun 2026","03 Jul 2026",0
+"Ancient","A6","T6",4,5,1536,16,"02 Jul 2026","06 Jul 2026",0
+"Ancient","A7","T7",5,5,2016,21,"05 Jul 2026","09 Jul 2026",0
+"Ancient","A8","T8",4,5,1632,17,"09 Jul 2026","13 Jul 2026",0
+"Ancient","A9","T9",2,4,768,8,"13 Jul 2026","16 Jul 2026",0
+"Ancient","A10","T10",4,5,1728,18,"16 Jul 2026","20 Jul 2026",0
+"Secondary","S1","T1",4,8,3072,32,"04 Jun 2026","11 Jun 2026",0
+"Secondary","S2","T2",3,8,2304,24,"15 Jun 2026","22 Jun 2026",0
+"Secondary","S3","T3",4,4,1344,14,"22 Jun 2026","25 Jun 2026",0
+"Secondary","S4","T4",5,5,2400,25,"25 Jun 2026","29 Jun 2026",0
+"Secondary","S5","T5",5,6,2304,24,"28 Jun 2026","03 Jul 2026",0
+"Secondary","S6","T6",5,4,1728,18,"03 Jul 2026","06 Jul 2026",0
+"Secondary","S7","T7",4,4,1248,13,"06 Jul 2026","09 Jul 2026",0
+"Secondary","S8","T8",5,5,1920,20,"09 Jul 2026","13 Jul 2026",0
+"Secondary","S9","T9",3,4,1056,11,"13 Jul 2026","16 Jul 2026",0
+"Secondary","S10","T10",5,5,2400,25,"16 Jul 2026","20 Jul 2026",0

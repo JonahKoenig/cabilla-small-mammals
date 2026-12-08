@@ -1,0 +1,110 @@
+file,column,description,units_or_values,status
+raw/Mammal_Data.csv,FilePath,Original path of the photograph on the field hard drive,text,from code
+raw/Mammal_Data.csv,FileName,Photograph file name,text,from code
+raw/Mammal_Data.csv,Location,Woodland type of the camera,Ancient | Secondary | Pasture (Pasture cameras are not used in this study),from code
+raw/Mammal_Data.csv,Transect,Transect within the woodland,T1-T10,from code
+raw/Mammal_Data.csv,id,Camera identifier: woodland letter + transect number + 'Cam' + camera number (e.g. A1Cam1),text,from code
+raw/Mammal_Data.csv,Timestamp,Photograph date and time from the camera (corrected where the camera clock was wrong),dd/Mon/yyyy hh:mm:ss,from code
+raw/Mammal_Data.csv,Date,Photograph date,dd/Mon/yyyy,from code
+raw/Mammal_Data.csv,Time,Photograph time,hh:mm:ss,from code
+raw/Mammal_Data.csv,Bin,"15-minute bin of the day containing the photograph; Bin 1 = 00:00:00-00:14:59, Bin 96 = 23:45:00-23:59:59",1-96,from code
+raw/Mammal_Data.csv,bin_start,Start time of the bin,hh:mm:ss,from code
+raw/Mammal_Data.csv,bin_end,End time of the bin,hh:mm:ss,from code
+raw/Mammal_Data.csv,APSY,Species present in the photograph: Apodemus sylvaticus (wood mouse),"1 = present, 0 = absent; NA = photograph not scored (treated as 0 by script 02)",from code
+raw/Mammal_Data.csv,MYGL,Species present in the photograph: Myodes glareolus (bank vole),"1 = present, 0 = absent; NA = photograph not scored (treated as 0 by script 02)",from code
+raw/Mammal_Data.csv,SOAR,Species present in the photograph: Sorex araneus (common shrew),"1 = present, 0 = absent; NA = photograph not scored (treated as 0 by script 02)",from code
+raw/Mammal_Data.csv,MIAG,Species present in the photograph: Microtus agrestis (field vole),"1 = present, 0 = absent; NA = not scored",INFERRED from the 4-letter code - please confirm
+raw/Mammal_Data.csv,SOMI,Species present in the photograph: Sorex minutus (pygmy shrew),"1 = present, 0 = absent; NA = not scored",INFERRED from the 4-letter code - please confirm
+raw/Mammal_Data.csv,NEFO,Species present in the photograph: Neomys fodiens (water shrew),"1 = present, 0 = absent; NA = not scored",INFERRED from the 4-letter code - please confirm
+raw/Mammal_Data.csv,RANO,"Species present in the photograph: Rattus norvegicus (brown rat). One entry ""v"" in the raw sheet is recoded to 0","1 = present, 0 = absent; NA = not scored",INFERRED from the 4-letter code - please confirm
+raw/Mammal_Data.csv,MUER,Species present in the photograph: Mustela erminea (stoat),"1 = present, 0 = absent; NA = not scored",INFERRED from the 4-letter code - please confirm
+raw/Mammal_Data.csv,SCCA,Species present in the photograph: Sciurus carolinensis (grey squirrel),"1 = present, 0 = absent; NA = not scored",INFERRED from the 4-letter code - please confirm
+raw/Mammal_Data.csv,Comments,"Free-text note on the photograph (values present: 'black screen', 'wrong date'). Dropped in script 01; those photographs are still used",text,from code
+raw/Mammal_Data.csv,(two unnamed columns),Empty trailing columns,,from code
+raw/Vegetation.csv,site,Woodland type,Ancient | Secondary,from code
+raw/Vegetation.csv,transect,Transect,T1-T10,from code
+raw/Vegetation.csv,id,Camera identifier (links to Mammal_Data.csv and Canopy.csv),text,from code
+raw/Vegetation.csv,total_tree,Total number of trees counted in the fixed survey area around the camera (repeated on the Q1 and Q2 rows),count,from code
+raw/Vegetation.csv,oak,Number of oak trees in the survey area,count,from code
+raw/Vegetation.csv,ash,Number of ash trees in the survey area,count,from code
+raw/Vegetation.csv,sycamore,Number of sycamore trees in the survey area,count,from code
+raw/Vegetation.csv,hazle,Number of hazel (column spelled 'hazle') trees in the survey area,count,from code
+raw/Vegetation.csv,beech,Number of beech trees in the survey area,count,from code
+raw/Vegetation.csv,alder,Number of alder trees in the survey area,count,from code
+raw/Vegetation.csv,rowan,Number of rowan trees in the survey area,count,from code
+raw/Vegetation.csv,holly,Number of holly trees in the survey area,count,from code
+raw/Vegetation.csv,willow,Number of willow trees in the survey area,count,from code
+raw/Vegetation.csv,elder,Number of elder trees in the survey area,count,from code
+raw/Vegetation.csv,hawthorn,Number of hawthorn trees in the survey area,count,from code
+raw/Vegetation.csv,ground_type,Description of ground surface,text,from code
+raw/Vegetation.csv,vegetation_height,Vegetation height,units to confirm (values ~50-120; probably cm),check
+raw/Vegetation.csv,quadrat,Quadrat within the camera location; only Q1 and Q2 rows are used,Q1 | Q2,from code
+raw/Vegetation.csv,species_no,Number of plant species in the quadrat,count,from code
+raw/Vegetation.csv,percent_bracken,Percentage ground cover of bracken in the quadrat,%,from code
+raw/Vegetation.csv,percent_thorn,Percentage ground cover of thorn / bramble in the quadrat,%,from code
+raw/Vegetation.csv,percent_reed,Percentage ground cover of reed in the quadrat,%,from code
+raw/Vegetation.csv,percent_juncus,Percentage ground cover of Juncus (rush) in the quadrat,%,from code
+raw/Vegetation.csv,percent_honey_suckle,Percentage ground cover of honeysuckle in the quadrat,%,from code
+raw/Vegetation.csv,percent_moss,Percentage ground cover of moss in the quadrat,%,from code
+raw/Vegetation.csv,percent_grass,Percentage ground cover of grass in the quadrat,%,from code
+raw/Vegetation.csv,percent_ivy,Percentage ground cover of ivy in the quadrat,%,from code
+raw/Vegetation.csv,percent_wildflower,Percentage ground cover of wildflower in the quadrat,%,from code
+raw/Vegetation.csv,percent_oak_sapling,Percentage ground cover of oak sapling in the quadrat,%,from code
+raw/Vegetation.csv,percent_bluebell,Percentage ground cover of bluebell in the quadrat,%,from code
+raw/Vegetation.csv,percent_other,Percentage ground cover of other vegetation in the quadrat,%,from code
+raw/Vegetation.csv,total_percent_cover,Total ground (understorey) cover in the quadrat = sum of the percent_* columns,%,from code
+raw/Vegetation.csv,additional_notes,Free-text notes,text,from code
+raw/Canopy.csv,Location,Woodland type,Ancient | Secondary,from code
+raw/Canopy.csv,Transect,Site/transect code (e.g. A1),text,from code
+raw/Canopy.csv,Cam,Camera number within the transect,1-5,from code
+raw/Canopy.csv,Photo,Camera identifier (becomes 'id'); links to the other files,text,from code
+raw/Canopy.csv,FC,Foliage cover from the canopy photograph,proportion 0-1,check
+raw/Canopy.csv,CC,Crown cover from the canopy photograph; used as canopy cover (x100 = %),proportion 0-1,check
+raw/Canopy.csv,CP,Crown porosity from the canopy photograph (not used in the analyses),,check
+raw/Canopy.csv,Le,Effective leaf area index from the canopy photograph (not used in the analyses),,check
+raw/Canopy.csv,L,Leaf area index from the canopy photograph (not used in the analyses),,check
+raw/Canopy.csv,CI,Clumping index from the canopy photograph (not used in the analyses),,check
+raw/Canopy.csv,foliage_cover_percent,Foliage cover (%) from the canopy photograph (not used in the analyses),,check
+raw/Canopy.csv,gap_fraction_percent,Gap fraction (%) from the canopy photograph (not used in the analyses),,check
+raw/Canopy.csv,crown_cover_percent,Crown cover (%) from the canopy photograph (not used in the analyses),,check
+raw/Canopy.csv,crown_porosity_percent,Crown porosity (%) from the canopy photograph (not used in the analyses),,check
+raw/Canopy.csv,(blank columns),Empty trailing columns,,from code
+raw/Canopy.csv,(note),Column names match standard digital cover photography outputs; please state the software/method used,,check
+raw/Moonlight.csv,Date,Date,dd/Mon/yyyy,from code
+raw/Moonlight.csv,lat / lon,"Site latitude and longitude used for the model (single site-level coordinate, not camera locations)",decimal degrees,from code
+raw/Moonlight.csv,sunAltDegrees / moonAltDegrees,Sun and moon altitude,degrees,from code
+raw/Moonlight.csv,moonlightModel / twilightModel,Modelled moonlight and twilight components,,check
+raw/Moonlight.csv,illumination,Moonlight illumination for the date; used as the moonlight covariate,units/derivation to confirm,check
+raw/Moonlight.csv,moonPhase,Moon phase,0-1,from code
+raw/Precipitation.csv,Date,Date (the column header in the raw file is damaged and is renamed by position),dd/Mon/yyyy,from code
+raw/Precipitation.csv,precipitation_mm,Daily precipitation,mm; data source to confirm,check
+derived/mammal_data_complete.csv,"Location, Transect, id",As in Mammal_Data.csv,,from code
+derived/mammal_data_complete.csv,"Date, Bin, bin_start, bin_end",Camera-day and 15-minute bin (every camera-day has all 96 bins except bins removed as unobservable because of black-screen photographs),,from code
+derived/mammal_data_complete.csv,photos_in_bin,Number of photographs in the bin (0 = no photographs),count,from code
+derived/mammal_data_complete.csv,APSY ... SCCA,Species recorded in the bin,"1 = recorded, 0 = not recorded",from code
+derived/mammal_data_complete.csv,"illumination, moonPhase, precipitation_mm",Daily values joined by Date,,from code
+derived/mammal_data_complete.csv,"FC, CC",Canopy metrics joined by camera id,proportion,from code
+derived/mammal_data_complete.csv,"site, transect",Woodland type and transect from Vegetation.csv,,from code
+derived/mammal_data_complete.csv,species_no,Maximum of Q1 and Q2 plant species counts,count,from code
+derived/mammal_data_complete.csv,"total_tree, vegetation_height, percent_*, total_percent_cover",Mean of Q1 and Q2 (identical total_tree on both rows),as in raw,from code
+derived/final_transect_data.csv,"woodland, siteID, Transect","Woodland type; site code (A1-A10, S1-S10); transect",,from code
+derived/final_transect_data.csv,n_cameras,Cameras that produced data on the transect,count,from code
+derived/final_transect_data.csv,n_dates,Distinct dates sampled on the transect (the stray 07/Jan/2023 camera-day on A3Cam5 is removed),count,from code
+derived/final_transect_data.csv,n_camera_bins,"Sampling effort: number of 15-minute camera-bins (camera-days x 96, minus bins removed as unobservable); used as the offset (log) in the abundance models",bins,from code
+derived/final_transect_data.csv,APSY ... SCCA,"Detections = number of 15-minute bins in which the species was recorded, summed over cameras and dates",count,from code
+derived/final_transect_data.csv,n_vegetation_cameras,Cameras contributing vegetation/canopy values,count,from code
+derived/final_transect_data.csv,"mean_FC, mean_CC",Mean foliage cover / crown cover across cameras,proportion,from code
+derived/final_transect_data.csv,"mean_species_no, mean_vegetation_height, mean_total_tree",Means across cameras,,from code
+derived/final_transect_data.csv,mean_percent_* (12 columns),Mean percentage ground cover per vegetation category across cameras,%,from code
+derived/final_transect_data.csv,mean_total_percent_cover,Mean total ground (understorey) cover across cameras,%,from code
+derived/final_transect_data.csv,"mean_illumination, mean_moonPhase, mean_precipitation_mm",Mean of the daily values over the distinct dates sampled on the transect,,from code
+derived/final_transect_data.csv,total_mammal_activity,Total detections of all species (including RANO),count,from code
+derived/final_transect_data.csv,mammal_species_richness,Number of species detected,count,from code
+derived/final_transect_data.csv,mammal_species_shannon,Shannon diversity H' (natural log) of species detections pooled over cameras and dates,,from code
+derived/final_transect_data.csv,activity_per_1000_camera_bins,total_mammal_activity / n_camera_bins x 1000,"detections per 1,000 bins",from code
+derived/analysis_data.csv,(all columns of final_transect_data.csv),,,from code
+derived/analysis_data.csv,vegetation_shannon,Shannon diversity (natural log) of the 12 mean_percent_* ground-cover categories,,from code
+derived/analysis_data.csv,ground_cover_percent,= mean_total_percent_cover; 'understorey cover' in the manuscript,%,from code
+derived/analysis_data.csv,tree_density,= mean_total_tree,trees per survey area,from code
+derived/analysis_data.csv,canopy_cover_percent,= mean_CC x 100,%,from code
+derived/analysis_data.csv,"rainfall_z, moonlight_z","mean_precipitation_mm and mean_illumination standardised across the 20 transects (mean 0, SD 1)",,from code

@@ -1,0 +1,49 @@
+"scenario","specification","response","estimate","p_value"
+"1. First analysis (RANO left out, nothing removed)","A: woodland + rainfall + moonlight (Table 2)","Mammal Shannon diversity",-0.234376350697616,0.0177934525832059
+"1. First analysis (RANO left out, nothing removed)","A: woodland + rainfall + moonlight (Table 2)","Wood mouse (APSY) relative abundance",0.436139300644494,0.000423268796838152
+"1. First analysis (RANO left out, nothing removed)","A: woodland + rainfall + moonlight (Table 2)","Bank vole (MYGL) relative abundance",-0.389081204583193,0.166390101548262
+"1. First analysis (RANO left out, nothing removed)","A: woodland + rainfall + moonlight (Table 2)","Common shrew (SOAR) relative abundance",-1.45116026778295,0.0137310121624683
+"1. First analysis (RANO left out, nothing removed)","B: A + understorey cover (Figure 10)","Mammal Shannon diversity",-0.156571664835338,0.148024449927352
+"1. First analysis (RANO left out, nothing removed)","B: A + understorey cover (Figure 10)","Wood mouse (APSY) relative abundance",0.360980356537032,0.0113520258583
+"1. First analysis (RANO left out, nothing removed)","B: A + understorey cover (Figure 10)","Bank vole (MYGL) relative abundance",0.138154580940334,0.621034668514028
+"1. First analysis (RANO left out, nothing removed)","B: A + understorey cover (Figure 10)","Common shrew (SOAR) relative abundance",-1.02264902880721,0.124989627348791
+"1. First analysis (RANO left out, nothing removed)","C: B + woodland x understorey interaction (Figure 10 lines)","Mammal Shannon diversity",-0.147792469144597,0.16756340696785
+"1. First analysis (RANO left out, nothing removed)","C: B + woodland x understorey interaction (Figure 10 lines)","Wood mouse (APSY) relative abundance",0.344454647965707,0.0136962139474387
+"1. First analysis (RANO left out, nothing removed)","C: B + woodland x understorey interaction (Figure 10 lines)","Bank vole (MYGL) relative abundance",0.143699948339767,0.606484612609721
+"1. First analysis (RANO left out, nothing removed)","C: B + woodland x understorey interaction (Figure 10 lines)","Common shrew (SOAR) relative abundance",-1.13691460548257,0.075126597506959
+"2. + include RANO in diversity","A: woodland + rainfall + moonlight (Table 2)","Mammal Shannon diversity",-0.228223832779237,0.0206182889646494
+"2. + include RANO in diversity","A: woodland + rainfall + moonlight (Table 2)","Wood mouse (APSY) relative abundance",0.436139300644494,0.000423268796838152
+"2. + include RANO in diversity","A: woodland + rainfall + moonlight (Table 2)","Bank vole (MYGL) relative abundance",-0.389081204583193,0.166390101548262
+"2. + include RANO in diversity","A: woodland + rainfall + moonlight (Table 2)","Common shrew (SOAR) relative abundance",-1.45116026778295,0.0137310121624683
+"2. + include RANO in diversity","B: A + understorey cover (Figure 10)","Mammal Shannon diversity",-0.150539460641278,0.163820617839726
+"2. + include RANO in diversity","B: A + understorey cover (Figure 10)","Wood mouse (APSY) relative abundance",0.360980356537032,0.0113520258583
+"2. + include RANO in diversity","B: A + understorey cover (Figure 10)","Bank vole (MYGL) relative abundance",0.138154580940334,0.621034668514028
+"2. + include RANO in diversity","B: A + understorey cover (Figure 10)","Common shrew (SOAR) relative abundance",-1.02264902880721,0.124989627348791
+"2. + include RANO in diversity","C: B + woodland x understorey interaction (Figure 10 lines)","Mammal Shannon diversity",-0.141462114345585,0.184562661281409
+"2. + include RANO in diversity","C: B + woodland x understorey interaction (Figure 10 lines)","Wood mouse (APSY) relative abundance",0.344454647965707,0.0136962139474387
+"2. + include RANO in diversity","C: B + woodland x understorey interaction (Figure 10 lines)","Bank vole (MYGL) relative abundance",0.143699948339767,0.606484612609721
+"2. + include RANO in diversity","C: B + woodland x understorey interaction (Figure 10 lines)","Common shrew (SOAR) relative abundance",-1.13691460548257,0.075126597506959
+"3. + remove unobservable black-screen bins","A: woodland + rainfall + moonlight (Table 2)","Mammal Shannon diversity",-0.228223832779237,0.0206182889646494
+"3. + remove unobservable black-screen bins","A: woodland + rainfall + moonlight (Table 2)","Wood mouse (APSY) relative abundance",0.435535117183006,0.000415637111399676
+"3. + remove unobservable black-screen bins","A: woodland + rainfall + moonlight (Table 2)","Bank vole (MYGL) relative abundance",-0.389857784185523,0.1655789298203
+"3. + remove unobservable black-screen bins","A: woodland + rainfall + moonlight (Table 2)","Common shrew (SOAR) relative abundance",-1.45185494065158,0.0136750608296936
+"3. + remove unobservable black-screen bins","B: A + understorey cover (Figure 10)","Mammal Shannon diversity",-0.150539460641278,0.163820617839726
+"3. + remove unobservable black-screen bins","B: A + understorey cover (Figure 10)","Wood mouse (APSY) relative abundance",0.360442867115949,0.0112361831846178
+"3. + remove unobservable black-screen bins","B: A + understorey cover (Figure 10)","Bank vole (MYGL) relative abundance",0.137609567370394,0.622378773236967
+"3. + remove unobservable black-screen bins","B: A + understorey cover (Figure 10)","Common shrew (SOAR) relative abundance",-1.02352319997646,0.124619612552751
+"3. + remove unobservable black-screen bins","C: B + woodland x understorey interaction (Figure 10 lines)","Mammal Shannon diversity",-0.141462114345585,0.184562661281409
+"3. + remove unobservable black-screen bins","C: B + woodland x understorey interaction (Figure 10 lines)","Wood mouse (APSY) relative abundance",0.343964811614979,0.0135482809123639
+"3. + remove unobservable black-screen bins","C: B + woodland x understorey interaction (Figure 10 lines)","Bank vole (MYGL) relative abundance",0.143142751194377,0.607847601725424
+"3. + remove unobservable black-screen bins","C: B + woodland x understorey interaction (Figure 10 lines)","Common shrew (SOAR) relative abundance",-1.1378005243827,0.0748571166811268
+"4. + remove stray 2023 camera-day (FINAL)","A: woodland + rainfall + moonlight (Table 2)","Mammal Shannon diversity",-0.228223832779237,0.0206182889646494
+"4. + remove stray 2023 camera-day (FINAL)","A: woodland + rainfall + moonlight (Table 2)","Wood mouse (APSY) relative abundance",0.42768621823052,0.000584744001052234
+"4. + remove stray 2023 camera-day (FINAL)","A: woodland + rainfall + moonlight (Table 2)","Bank vole (MYGL) relative abundance",-0.393480569935899,0.160637387950853
+"4. + remove stray 2023 camera-day (FINAL)","A: woodland + rainfall + moonlight (Table 2)","Common shrew (SOAR) relative abundance",-1.45712793821307,0.0133040343427433
+"4. + remove stray 2023 camera-day (FINAL)","B: A + understorey cover (Figure 10)","Mammal Shannon diversity",-0.150539460641278,0.163820617839726
+"4. + remove stray 2023 camera-day (FINAL)","B: A + understorey cover (Figure 10)","Wood mouse (APSY) relative abundance",0.348643319834701,0.0147703465837633
+"4. + remove stray 2023 camera-day (FINAL)","B: A + understorey cover (Figure 10)","Bank vole (MYGL) relative abundance",0.125790889066531,0.65286128264772
+"4. + remove stray 2023 camera-day (FINAL)","B: A + understorey cover (Figure 10)","Common shrew (SOAR) relative abundance",-1.03734310793845,0.119938415247761
+"4. + remove stray 2023 camera-day (FINAL)","C: B + woodland x understorey interaction (Figure 10 lines)","Mammal Shannon diversity",-0.141462114345585,0.184562661281409
+"4. + remove stray 2023 camera-day (FINAL)","C: B + woodland x understorey interaction (Figure 10 lines)","Wood mouse (APSY) relative abundance",0.332986963236927,0.0178564315900051
+"4. + remove stray 2023 camera-day (FINAL)","C: B + woodland x understorey interaction (Figure 10 lines)","Bank vole (MYGL) relative abundance",0.132107582843637,0.635863857758853
+"4. + remove stray 2023 camera-day (FINAL)","C: B + woodland x understorey interaction (Figure 10 lines)","Common shrew (SOAR) relative abundance",-1.15021828453194,0.0715165969998135

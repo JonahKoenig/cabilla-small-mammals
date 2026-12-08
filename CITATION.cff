@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use these data or code, please cite them as below."
+title: "cabilla-small-mammals: data and R code for small-mammal communities in ancient and secondary woodland at Cabilla Woods, Cornwall"
+type: software
+authors:
+  - family-names: Koenig
+    given-names: Jonah
+    affiliation: "Centre for Ecology and Conservation, University of Exeter"
+  - family-names: Ramsden
+    given-names: Rosie
+    affiliation: "Centre for Ecology and Conservation, University of Exeter"
+license: MIT
+repository-code: "https://github.com/REPLACE-WITH-YOUR-USERNAME/cabilla-small-mammals"

@@ -1,0 +1,11 @@
+"woodland","variable","mean","sd"
+"Ancient","vegetation_shannon",1.15595073472389,0.376087680959165
+"Ancient","ground_cover_percent",58.615,18.8081586906676
+"Ancient","tree_density",9.715,3.1853004393446
+"Ancient","canopy_cover_percent",91.4378425275,7.29615796507812
+"Ancient","mammal_species_shannon",0.845825184673301,0.186576447800919
+"Secondary","vegetation_shannon",1.35474056164102,0.358261435741439
+"Secondary","ground_cover_percent",38.0116666666667,17.888967046068
+"Secondary","tree_density",12.65,5.19792218696359
+"Secondary","canopy_cover_percent",91.5257295291667,13.76203105149
+"Secondary","mammal_species_shannon",0.617562900723954,0.202014999142322

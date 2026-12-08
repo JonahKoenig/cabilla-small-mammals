@@ -1,0 +1,25 @@
+"response","specification","model_type","term","estimate","std_error","statistic","p_value","ci_low","ci_high","n","theta"
+"Vegetation Shannon diversity","woodland only (manuscript)","Linear model","(Intercept)",1.15595073472389,0.116144995610823,9.95265210218127,9.60718606567429e-09,0.911939153581412,1.39996231586636,20,NA
+"Vegetation Shannon diversity","woodland only (manuscript)","Linear model","woodlandSecondary",0.198789826917129,0.164253827994589,1.21025993332514,0.241832895653257,-0.146294660510663,0.543874314344921,20,NA
+"Vegetation Shannon diversity","woodland + rainfall + moonlight (sensitivity)","Linear model","(Intercept)",1.15398472057624,0.118093083598896,9.77182308572579,3.78349946913452e-08,0.903638566853561,1.40433087429892,20,NA
+"Vegetation Shannon diversity","woodland + rainfall + moonlight (sensitivity)","Linear model","woodlandSecondary",0.202721855212425,0.167026298927556,1.21371219091881,0.242470483499621,-0.151358080993415,0.556801791418265,20,NA
+"Vegetation Shannon diversity","woodland + rainfall + moonlight (sensitivity)","Linear model","rainfall_z",0.0679993994628501,0.0861044222912946,0.789731789068923,0.441231840891397,-0.11453382163885,0.25053262056455,20,NA
+"Vegetation Shannon diversity","woodland + rainfall + moonlight (sensitivity)","Linear model","moonlight_z",0.0829727539217709,0.0860993183653371,0.963686536630876,0.349543178586079,-0.0995496473402452,0.265495155183787,20,NA
+"Understorey cover (%)","woodland only (manuscript)","Linear model","(Intercept)",58.615,5.80414496419861,10.0988173730242,7.67509842787372e-09,46.4209439199611,70.8090560800389,20,NA
+"Understorey cover (%)","woodland only (manuscript)","Linear model","woodlandSecondary",-20.6033333333333,8.20830052634918,-2.51006079360707,0.021846069378915,-37.8483328220624,-3.35833384460424,20,NA
+"Understorey cover (%)","woodland + rainfall + moonlight (sensitivity)","Linear model","(Intercept)",58.6030945366649,5.6291992869962,10.410556022069,1.56481943981834e-08,46.6697251377891,70.5364639355406,20,NA
+"Understorey cover (%)","woodland + rainfall + moonlight (sensitivity)","Linear model","woodlandSecondary",-20.5795224066631,7.96172217863403,-2.58480790272863,0.0199464970606009,-37.4576194440767,-3.70142536924941,20,NA
+"Understorey cover (%)","woodland + rainfall + moonlight (sensitivity)","Linear model","rainfall_z",4.5372517585239,4.10438052592189,1.10546566768557,0.285304048637569,-4.16364626839843,13.2381497854462,20,NA
+"Understorey cover (%)","woodland + rainfall + moonlight (sensitivity)","Linear model","moonlight_z",-5.20346103601419,4.10413723465127,-1.26785746638327,0.222989216987379,-13.9038433084827,3.49692123645429,20,NA
+"Tree density","woodland only (manuscript)","Linear model","(Intercept)",9.71499999999999,1.36316789044155,7.12678171788008,1.22012053580787e-06,6.85109053442246,12.5789094655775,20,NA
+"Tree density","woodland only (manuscript)","Linear model","woodlandSecondary",2.935,1.92781051845396,1.52245252938747,0.14527033236086,-1.11517960762843,6.98517960762843,20,NA
+"Tree density","woodland + rainfall + moonlight (sensitivity)","Linear model","(Intercept)",9.6857783146633,1.32244333549071,7.32415374989907,1.70906842006944e-06,6.88232367983672,12.4892329494899,20,NA
+"Tree density","woodland + rainfall + moonlight (sensitivity)","Linear model","woodlandSecondary",2.99344337067338,1.87041280604252,1.600418560546,0.129062908971349,-0.971654648587459,6.95854138993422,20,NA
+"Tree density","woodland + rainfall + moonlight (sensitivity)","Linear model","rainfall_z",0.744700729788463,0.964224287699643,0.772331437082031,0.45117651638586,-1.29936344734385,2.78876490692078,20,NA
+"Tree density","woodland + rainfall + moonlight (sensitivity)","Linear model","moonlight_z",1.60116498958343,0.964167132338282,1.66067161582278,0.116246320335091,-0.442778023595456,3.64510800276231,20,NA
+"Canopy cover (%)","woodland only (manuscript)","Linear model","(Intercept)",91.4378425275,3.48301176938543,26.2525218350422,8.41217935418978e-16,84.1203063347792,98.7553787202207,20,NA
+"Canopy cover (%)","woodland only (manuscript)","Linear model","woodlandSecondary",0.0878870016666757,4.92572248216998,0.0178424590473392,0.98596082230271,-10.260671925235,10.4364459285684,20,NA
+"Canopy cover (%)","woodland + rainfall + moonlight (sensitivity)","Linear model","(Intercept)",91.5086752094458,3.31009961680109,27.6452934361778,6.1962507063087e-15,84.4915774908389,98.5257729280527,20,NA
+"Canopy cover (%)","woodland + rainfall + moonlight (sensitivity)","Linear model","woodlandSecondary",-0.05377836222497,4.68167712474718,-0.0114869865631484,0.990976924881994,-9.97849050821945,9.87093378376951,20,NA
+"Canopy cover (%)","woodland + rainfall + moonlight (sensitivity)","Linear model","rainfall_z",-4.74165329118625,2.41347085320717,-1.9646615101588,0.0670647067052945,-9.85798294241618,0.374676360043675,20,NA
+"Canopy cover (%)","woodland + rainfall + moonlight (sensitivity)","Linear model","moonlight_z",0.180289798584861,2.41332779230266,0.0747058891709189,0.941374784857616,-4.93573657707548,5.2963161742452,20,NA

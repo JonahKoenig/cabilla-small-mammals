@@ -1,0 +1,10 @@
+"code","species","common_name","meaning_confirmed_in_scripts"
+"APSY","Apodemus sylvaticus","Wood mouse",TRUE
+"MIAG","Microtus agrestis","Field vole",FALSE
+"MYGL","Myodes glareolus","Bank vole",TRUE
+"SOAR","Sorex araneus","Common shrew",TRUE
+"SOMI","Sorex minutus","Pygmy shrew",FALSE
+"NEFO","Neomys fodiens","Water shrew",FALSE
+"RANO","Rattus norvegicus","Brown rat",FALSE
+"MUER","Mustela erminea","Stoat",FALSE
+"SCCA","Sciurus carolinensis","Grey squirrel",FALSE
